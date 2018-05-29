@@ -1,4 +1,5 @@
 * **[Home](Home)**
 * **Developer Resources**
-	* [Current Bots](Current-Bots)
 	* [Bot Opportunities](Bot-Opportunities)
+* **Current Bots**
+	* [IA Wishlist Bot](IA-Wishlist-Bot)
