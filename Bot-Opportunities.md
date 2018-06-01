@@ -1,6 +1,6 @@
 # Bot Opportunities
 
-**Legend**
+## Legend
 - A: Authors
 - E: Editions
 - W: Works
@@ -11,10 +11,9 @@ From multiple sources
   - Some from Amazon bulk imports
   - Some from external MARC records
 * Some are lossy, others can be reconstructed.
-* Important point to note: there are multiple styles that look similar, but require
-  different translation to fix.
+* Important point to note: there are multiple styles that look similar, but require different translation to fix.
 * Combining diacritics ([Github issue](https://github.com/internetarchive/openlibrary/issues/150) )
-    - Some external MARC records have had subsequent correction, reimportation could catch many such cases
+  - Some external MARC records have had subsequent correction, reimportation could catch many such cases
 * NFC Normalisation. Of titles, description, place, i.e. all text fields. Ensure all input mechanisms normalise correctly. UI + import paths. TEST.
 
 

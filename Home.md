@@ -11,7 +11,8 @@ Open Library and its 1.5M users are so grateful you're here!
 **Maintainer:** Charles([@hornc](https://github.com/hornc))
 
 ### 3. IA-Wishlist Bot
-**Maintainer:** Salman Shah([@salman-bhai](https://github.com/salman-bhai))
+* **Maintainer:** Salman Shah([@salman-bhai](https://github.com/salman-bhai))
+* **Documentation:** [IA Wishlist Bot](IA-Wishlist-Bot)
 
 ## Goals for the Open Library Bots
 
@@ -23,7 +24,7 @@ Open Library and its 1.5M users are so grateful you're here!
 ### Future Plans
 * Make Open Library Bots much more convenient to use for ordinary librarians.
 
-You might also consider trying the [openlibrary-client](github.com/internetarchive/openlibrary-client) Python tool which provides convenience methods for downloading book, author, list, and subject data.
+You might also consider trying the [openlibrary-client](https://github.com/internetarchive/openlibrary-client) Python tool which provides convenience methods for downloading book, author, list, and subject data.
 
 ## Applying for a `bot account`
 
