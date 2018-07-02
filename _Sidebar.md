@@ -3,3 +3,4 @@
 	* [Bot Opportunities](Bot-Opportunities)
 * **Current Bots**
 	* [IA Wishlist Bot](IA-Wishlist-Bot)
+	* [ONIX Bot](ONIX-Bot)
