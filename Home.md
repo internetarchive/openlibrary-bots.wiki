@@ -14,6 +14,10 @@ Open Library and its 1.5M users are so grateful you're here!
 * **Maintainer:** Salman Shah([@salman-bhai](https://github.com/salman-bhai))
 * **Documentation:** [IA Wishlist Bot](IA-Wishlist-Bot)
 
+### 4. ONIX Bot
+* **Maintainer:** Salman Shah([@salman-bhai](https://github.com/salman-bhai))
+* **Documentation:** [ONIX-Bot](ONIX-Bot)
+
 ## Goals for the Open Library Bots
 
 ### In progress:

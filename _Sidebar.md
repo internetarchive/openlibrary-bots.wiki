@@ -4,3 +4,4 @@
 * **Current Bots**
 	* [IA Wishlist Bot](IA-Wishlist-Bot)
 	* [ONIX Bot](ONIX-Bot)
+	* [Google Books Bot](Google-Books-Bot)

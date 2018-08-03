@@ -3,7 +3,10 @@
 ## Maintainer
 - [Salman Shah](https://github.com/salman-bhai)
 
-## Issue
+## Getting Started
+- Refer to the Github README for the bot, to get started with the Bot. 
+
+## Issues
 - https://github.com/internetarchive/openlibrary/issues/869
 
 * Data for this can be found on the server.openjournal.foundation server. Contact admin to get access to the data
