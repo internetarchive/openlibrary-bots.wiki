@@ -1,5 +1,7 @@
 # Bot Opportunities
 
+Also see [`Ideas for new bots`](https://github.com/internetarchive/openlibrary-bots/labels/Ideas%20for%20new%20bots)
+
 ## Legend
 - A: Authors
 - E: Editions
